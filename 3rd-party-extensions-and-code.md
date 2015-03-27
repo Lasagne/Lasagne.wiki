@@ -1,5 +1,5 @@
 This page lists various projects that make use of Lasagne or implement additional functionality to be used with the library, such as `Layer` subclasses and helper functions.
 
 * [nolearn](https://github.com/dnouri/nolearn): scikit-learn compatible wrappers for neural net libraries, including Lasagne, and other utilities
-* [craffel's fork](https://github.com/craffel/nntools): Colin raffel's fork of Lasagne contains implementations of recurrent and LSTM layers. This will be merged into the main library eventually.
+* [craffel's fork](https://github.com/craffel/nntools): Colin Raffel's fork of Lasagne contains implementations of recurrent and LSTM layers. This will be merged into the main library eventually.
 * [kaggle-ndsb](https://github.com/benanne/kaggle-ndsb): winning solution for the National Data Science Bowl on Kaggle (plankton classification)
