@@ -6,3 +6,4 @@ This page lists various projects that make use of Lasagne or implement additiona
 * [lasagne-draw](https://github.com/skaae/lasagne-draw): an implementation of Gregor et al.'s [DRAW](http://arxiv.org/abs/1502.04623)
 * [draw_net.py](https://gist.github.com/ebenolson/1682625dc9823e27d771): functions to draw diagrams of a Lasagne network using pydot/graphviz.
 * [deep_q_rl](https://github.com/spragunr/deep_q_rl/tree/lasagne_nature): an implementation of DeepMind's atari reinforcement learning "deep Q network"
+* [transformer_network](https://github.com/skaae/transformer_network): Spatial Transformer Network implementation in the form of a `TransformerLayer` class
