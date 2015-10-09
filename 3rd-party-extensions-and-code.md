@@ -8,4 +8,4 @@ This page lists various projects that make use of Lasagne or implement additiona
 * [deep_q_rl](https://github.com/spragunr/deep_q_rl/tree/lasagne_nature): an implementation of DeepMind's atari reinforcement learning "deep Q network"
 * [transformer_network](https://github.com/skaae/transformer_network): Spatial Transformer Network implementation in the form of a `TransformerLayer` class
 * [toppings](https://github.com/Botev/Toppings): A wrapper for automate training of Lasagne networks. Provides additionally a Caffe like interface trough json specification
-* [parmesan](https://github.com/casperkaae/parmesan) Parmesan is a library adding variational and semi-supervised neural network models to lasagne
+* [Parmesan](https://github.com/casperkaae/parmesan) Parmesan is a library adding variational and semi-supervised neural network models to Lasagne.
