@@ -10,3 +10,4 @@ This page lists various projects that make use of Lasagne or implement additiona
 * [toppings](https://github.com/Botev/Toppings): A wrapper for automate training of Lasagne networks. Provides additionally a Caffe like interface trough json specification
 * [Parmesan](https://github.com/casperkaae/parmesan) Parmesan is a library adding variational and semi-supervised neural network models to Lasagne.
 * [BinaryConnect](https://github.com/MatthieuCourbariaux/BinaryConnect): training Deep Neural Networks with binary weights during propagations
+* [TensorNet](https://github.com/Bihaqo/TensorNet): implementation of Novikov et al.'s ["Tensorizing Neural Networks"](http://arxiv.org/abs/1509.06569) by the first author
