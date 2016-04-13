@@ -35,7 +35,7 @@ To test your installation, download Lasagne's MNIST example. We assume you want 
 mkdir -p ~/code/mnist
 cd ~/code/mnist
 wget https://github.com/Lasagne/Lasagne/raw/master/examples/mnist.py
-python mnist.py 5
+python mnist.py mlp 5
 ```
 If everything was installed correctly, this will download the MNIST dataset (11 MiB) and train a simple network on it for 5 epochs. Including compilation, this should take between 1 and 5 minutes.
 
