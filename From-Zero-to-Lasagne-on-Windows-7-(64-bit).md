@@ -57,7 +57,7 @@ Download the latest precompiled version ("Binary Package") from <http://www.open
 At the time of writing, this was version 0.2.15: [OpenBLAS-v0.2.15-Win64-int32.zip](https://sourceforge.net/projects/openblas/files/v0.2.15/OpenBLAS-v0.2.15-Win64-int32.zip/download) (19 MiB) and [mingw64_dll.zip](https://sourceforge.net/projects/openblas/files/v0.2.15/mingw64_dll.zip/download) (0.5 MiB). **Note:** At the time of writing, more recent OpenBLAS versions were only available in source form (OpenBlas...version.zip), not as precompiled packages.
 
 After downloading, extract the first file, we assume to `C:\Lasagne\OpenBLAS`.
-Open the second file. You will find three DLLs inside: `libfc_s_seh-1.dll`, `libgfortran-3.dll`, `libquadmath-0.dll`.
+Open the second file. You will find three DLLs inside: `libgcc_s_seh-1.dll`, `libgfortran-3.dll`, `libquadmath-0.dll`.
 Copy all of them to a directory on your PATH. A convenient option is to place them inside your WinPython installation at `C:\Lasagne\WinPython\python-3.4.4.amd64\DLLs` (if you installed a different version, adapt it accordingly).
 Move `C:\Lasagne\OpenBLAS\bin\libopenblas.dll` to the same directory.
 
