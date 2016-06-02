@@ -11,7 +11,7 @@ You're welcome to add your own guide to this list, or give feedback and ask ques
 
 ## Mac OS
 
-* add your own!
+* add your own! ... or just follow the [generic setup guide](http://lasagne.readthedocs.io/en/latest/user/installation.html) for now.
 
 ## Windows
 * [[From Zero to Lasagne on Windows 7 (64-bit)]] (Jan Schlüter)  
