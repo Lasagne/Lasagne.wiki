@@ -13,3 +13,4 @@ This page lists various projects that make use of Lasagne or implement additiona
 * [TensorNet](https://github.com/Bihaqo/TensorNet): implementation of Novikov et al.'s ["Tensorizing Neural Networks"](http://arxiv.org/abs/1509.06569) by the first author
 * [NTM-Lasagne](https://github.com/snipsco/ntm-lasagne): an implementation of Neural Turing Machines, along with reproductions of experiments from the paper.
 * [neural-doodle](https://github.com/alexjc/neural-doodle): implementation of [semantic style transfer](http://arxiv.org/abs/1603.01768)
+* [AgentNet](https://github.com/yandexdataschool/AgentNet): a library for Deep Reinforcement Learning and custom recurrences
