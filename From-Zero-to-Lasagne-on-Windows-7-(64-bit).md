@@ -167,9 +167,9 @@ If it doesn't work, try testing `nvcc` separately. Download [cuda_check.c](https
 Launch the WinPython command prompt, and enter:
 ```
 cd C:\Lasagne\code
-nvcc -o cuda_check.exe cuda_check.c --compiler-bindir="C:\Program Files (x86)\Microsoft Visual Studio 10.0\VC\bin\amd64" --cl-version=2010
+nvcc -o cuda_check.exe cuda_check.c --compiler-bindir="C:\Program Files (x86)\Microsoft Visual Studio 10.0\VC\bin\amd64" --cl-version=2010 -lcuda -lcudart -lcublas
 ```
-If it doesn't work, you should get better error messages. Try adapting or removing the last two command line switches until it works, then adapt the `.theanorc` file accordingly. In the end, you should obtain a `cuda_check.exe` that you can run from the command prompt to list your installed devices, e.g.:
+If it doesn't work, you should get better error messages. Try adapting or removing the last three command line switches until it works, then adapt the `.theanorc` file accordingly. In the end, you should obtain a `cuda_check.exe` that you can run from the command prompt to list your installed devices, e.g.:
 ```
 Found 2 device(s).
 Device: 0
