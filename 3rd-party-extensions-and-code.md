@@ -14,3 +14,4 @@ This page lists various projects that make use of Lasagne or implement additiona
 * [NTM-Lasagne](https://github.com/snipsco/ntm-lasagne): an implementation of Neural Turing Machines, along with reproductions of experiments from the paper.
 * [neural-doodle](https://github.com/alexjc/neural-doodle): implementation of [semantic style transfer](http://arxiv.org/abs/1603.01768)
 * [AgentNet](https://github.com/yandexdataschool/AgentNet): a library for Deep Reinforcement Learning and custom recurrences
+* [Gelato](https://github.com/ferrine/gelato): a library for Bayesian Neural Networks based on Lasagne and PyMC3
