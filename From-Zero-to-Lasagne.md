@@ -16,3 +16,5 @@ You're welcome to add your own guide to this list, or give feedback and ask ques
 ## Windows
 * [[From Zero to Lasagne on Windows 7 (64-bit)]] (Jan Schlüter)  
   Including OpenBLAS and support for Nvidia GPUs
+* [Anaconda Python, CUDA, cuDNN, Theano, PyCharm on Windows 10](https://github.com/Theano/Theano/issues/5348) (@mustgoplay)  
+  All the preliminaries needed for Lasagne, including MKL BLAS and support for Nvidia GPUs
