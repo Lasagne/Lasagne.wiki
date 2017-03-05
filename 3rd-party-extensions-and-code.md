@@ -7,7 +7,6 @@ This page lists various projects that make use of Lasagne or implement additiona
 * [draw_net.py](https://gist.github.com/ebenolson/1682625dc9823e27d771): functions to draw diagrams of a Lasagne network using pydot/graphviz.
 * [deep_q_rl](https://github.com/spragunr/deep_q_rl/tree/lasagne_nature): an implementation of DeepMind's atari reinforcement learning "deep Q network"
 * [transformer_network](https://github.com/skaae/transformer_network): Spatial Transformer Network implementation in the form of a `TransformerLayer` class. Merged into the main library in [August 2015](https://github.com/Lasagne/Lasagne/pull/361).
-* [toppings](https://github.com/Botev/Toppings): A wrapper for automate training of Lasagne networks. Provides additionally a Caffe like interface trough json specification
 * [Parmesan](https://github.com/casperkaae/parmesan) Parmesan is a library adding variational and semi-supervised neural network models to Lasagne.
 * [BinaryConnect](https://github.com/MatthieuCourbariaux/BinaryConnect): training Deep Neural Networks with binary weights during propagations
 * [TensorNet](https://github.com/Bihaqo/TensorNet): implementation of Novikov et al.'s ["Tensorizing Neural Networks"](http://arxiv.org/abs/1509.06569) by the first author
@@ -15,3 +14,5 @@ This page lists various projects that make use of Lasagne or implement additiona
 * [neural-doodle](https://github.com/alexjc/neural-doodle): implementation of [semantic style transfer](http://arxiv.org/abs/1603.01768)
 * [AgentNet](https://github.com/yandexdataschool/AgentNet): a library for Deep Reinforcement Learning and custom recurrences
 * [Gelato](https://github.com/ferrine/gelato): a library for Bayesian Neural Networks based on Lasagne and PyMC3
+
+[//]: # (* [toppings](https://github.com/Botev/Toppings): A wrapper for automate training of Lasagne networks. Provides additionally a Caffe like interface trough json specification)
