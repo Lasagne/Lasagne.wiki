@@ -48,3 +48,4 @@ If this takes too much space, you can reduce the list of authors by adding `othe
   url          = {http://dx.doi.org/10.5281/zenodo.27878}
 }
 ```
+To also cite Theano, please refer to: http://deeplearning.net/software/theano/citation.html
