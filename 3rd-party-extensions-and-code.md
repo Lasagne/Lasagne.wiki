@@ -14,5 +14,5 @@ This page lists various projects that make use of Lasagne or implement additiona
 * [neural-doodle](https://github.com/alexjc/neural-doodle): implementation of [semantic style transfer](http://arxiv.org/abs/1603.01768)
 * [AgentNet](https://github.com/yandexdataschool/AgentNet): a library for Deep Reinforcement Learning and custom recurrences
 * [Gelato](https://github.com/ferrine/gelato): a library for Bayesian Neural Networks based on Lasagne and PyMC3
-
-[//]: # (* [toppings](https://github.com/Botev/Toppings): A wrapper for automate training of Lasagne networks. Provides additionally a Caffe like interface trough json specification)
+* [toppings](https://github.com/Botev/Toppings): A wrapper for automating training of Lasagne networks. Additionally provides a Caffe-like interface trough JSON specifications.
+* [DIGITS Training](https://github.com/Lasagne/Lasagne/issues/874): A modified DIGITS version to train Lasagne models.
