@@ -1,4 +1,5 @@
 # From Zero to Lasagne on Windows Vista or XP
+To use Lasagne on Windows Vista or Windows XP, another way is needed than to use the python distribution WinPython as in the Windows 7 guide. In this tutorial you are guided through installing an older version of anaconda. Still, this allows you to use accelerated linear algebra operations (BLAS) using the mkl implementation. For CUDA support, look into the Windows 7 guide.
 
 ## Python
 Winpython and recent versions of Anaconda require Windows 7, but an older Version of anaconda (up to 2.3.0) can be used. Go to https://repo.continuum.io/archive/ and get
@@ -16,7 +17,7 @@ To get the mkl implementation of BLAS, go to https://www.lfd.uci.edu/~gohlke/pyt
 ```bash
 pip install numpy.whl
 ```
-Possibly it is nescessary to install (if not done) Visual C++ 2010/2013 as mentioned in the above website.
+Also the Microsoft Visual C++ 2010 Redistributable Package needs to be installed if it is not installed yet.
 
 ## Installing theano and lasagne
 Now theano and lasagne can be installed using
