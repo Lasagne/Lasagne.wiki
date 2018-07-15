@@ -6,21 +6,21 @@ Winpython and recent versions of Anaconda require Windows 7, but an older Versio
 Anaconda3-2.3.0-Windows-x86.exe
 and install it.
 
-## Requirements for theano
-To install the requirements for theano, type into the command prompt and install:
+## Requirements for Theano
+To install the requirements for Theano, type into the command prompt and install:
 ```bash
 conda install mkl-service libpython
 conda install m2w64-toolchain
 ```
-The package m2w64-toolchain contains a c++ compiler which is used by theano, which means that no additional gcc has to be installed.
+The package m2w64-toolchain contains a c++ compiler which is used by Theano, which means that no additional gcc has to be installed.
 To get the mkl implementation of BLAS, go to https://www.lfd.uci.edu/~gohlke/pythonlibs/ and download the file numpy-1.14.5+mkl-cp34-cp34m-win32.whl as numpy.whl. In the command prompt go to the directory you downloaded the file in and install it by:
 ```bash
 pip install numpy.whl
 ```
 Also the Microsoft Visual C++ 2010 Redistributable Package needs to be installed if it is not installed yet.
 
-## Installing theano and lasagne
-Now theano and lasagne can be installed using
+## Installing Theano and Lasagne
+Now Theano and Lasagne can be installed using
 ```bash
 pip install --upgrade https://github.com/Theano/Theano/archive/master.zip
 pip install --upgrade https://github.com/Lasagne/Lasagne/archive/master.zip
