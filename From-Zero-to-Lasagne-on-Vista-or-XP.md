@@ -1,14 +1,12 @@
-# From Zero to Lasagne on Windows Vista/XP
+# From Zero to Lasagne on Windows Vista or XP
 
 ## Python
-Winpython and recent versions of Anaconda require Windows 7, but an older Version of anaconda 
-
-(up to 2.3.0) can be used. Go to https://repo.continuum.io/archive/ and get
+Winpython and recent versions of Anaconda require Windows 7, but an older Version of anaconda (up to 2.3.0) can be used. Go to https://repo.continuum.io/archive/ and get
 Anaconda3-2.3.0-Windows-x86.exe
 and install it.
 
 ## Requirements for theano
-To install the requirements for theano type into the command prompt and install:
+To install the requirements for theano, type into the command prompt and install:
 ```bash
 conda install mkl-service libpython
 conda install m2w64-toolchain
