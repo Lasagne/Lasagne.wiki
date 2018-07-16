@@ -13,9 +13,9 @@ conda install mkl-service libpython
 conda install m2w64-toolchain
 ```
 The package m2w64-toolchain contains a c++ compiler which is used by Theano, which means that no additional gcc has to be installed.
-To get the mkl implementation of BLAS, go to https://www.lfd.uci.edu/~gohlke/pythonlibs/ and download the file numpy-1.14.5+mkl-cp34-cp34m-win32.whl as numpy.whl. In the command prompt go to the directory you downloaded the file in and install it by:
+To get the mkl implementation of BLAS, go to https://www.lfd.uci.edu/~gohlke/pythonlibs/ and download the file numpy-1.14.5+mkl-cp34-cp34m-win32.whl. In the command prompt go to the directory you downloaded the file in and install it by:
 ```bash
-pip install numpy.whl
+pip install numpy-1.14.5+mkl-cp34-cp34m-win32.whl
 ```
 Also the Microsoft Visual C++ 2010 Redistributable Package needs to be installed if it is not installed yet.
 
