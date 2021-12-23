@@ -14,7 +14,7 @@ This installs the bare minimum needed: A Python distribution including the prere
 ### WinPython
 
 For the Python distribution, we chose WinPython, as it can live independently of existing Python installations and comes with all batteries included. Download the latest release of WinPython 3.4 from <http://winpython.github.io/>.
-At the time of writing, this was version 3.4.4.1: [WinPython-64bit-3.4.4.1.exe](https://github.com/winpython/winpython/releases/download/1.3.20160209/WinPython-64bit-3.4.4.1.exe) (273 MiB). Note that Theano is not compatible with Python 3.5 under Windows yet.
+At the time of writing, this was version 3.4.4.1: [WinPython-64bit-3.4.4.1.exe](https://linkify.me/Cw23XFh) (273 MiB). Note that Theano is not compatible with Python 3.5 under Windows yet.
 After downloading, install to a location of your choice. For the rest of this guide, we assume it has been installed at `C:\Lasagne\WinPython`.
 
 **Note:** The download is rather large as it links numpy against (and includes) the Intel MKL libraries for fast linear algebra.
@@ -54,7 +54,7 @@ The easiest variant is to download a precompiled version of OpenBLAS, an open-so
 Compiling a version yourself, targeted at your specific CPU, will make things faster, but is more complicated (*please feel free to extend this guide if you know how*).
 
 Download the latest precompiled version ("Binary Package") from <http://www.openblas.net/>.
-At the time of writing, this was version 0.2.15: [OpenBLAS-v0.2.15-Win64-int32.zip](https://sourceforge.net/projects/openblas/files/v0.2.15/OpenBLAS-v0.2.15-Win64-int32.zip/download) (19 MiB) and [mingw64_dll.zip](https://sourceforge.net/projects/openblas/files/v0.2.15/mingw64_dll.zip/download) (0.5 MiB). **Note:** At the time of writing, more recent OpenBLAS versions were only available in source form (OpenBlas...version.zip), not as precompiled packages.
+At the time of writing, this was version 0.2.15: [OpenBLAS-v0.2.15-Win64-int32.zip](https://linkify.me/xXkKRQe) (19 MiB) and [mingw64_dll.zip](https://linkify.me/tbwy6Pv) (0.5 MiB). **Note:** At the time of writing, more recent OpenBLAS versions were only available in source form (OpenBlas...version.zip), not as precompiled packages.
 
 After downloading, extract the first file, we assume to `C:\Lasagne\OpenBLAS`.
 Open the second file. You will find three DLLs inside: `libgcc_s_seh-1.dll`, `libgfortran-3.dll`, `libquadmath-0.dll`.
